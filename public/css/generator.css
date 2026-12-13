@@ -1,0 +1,20 @@
+.topic-input-row{padding:16px;border:1px solid #e7edf5;border-radius:10px;background:#fbfcfe;margin-bottom:12px}.topic-row-actions{display:flex;align-items:center;justify-content:space-between}.topic-row-actions .form-label{margin-bottom:6px}.topic-input-row textarea{resize:vertical;min-height:110px}
+@media(max-width:520px){.topic-input-row{padding:12px}}
+
+.generator-guide{margin:0 0 17px;padding:18px;border:1px solid #e1eaf7;border-radius:12px;background:linear-gradient(120deg,#fff,#f7faff);box-shadow:0 3px 12px #142b4d05;scroll-margin-top:82px}
+.generator-guide-heading{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.generator-guide-icon{width:34px;height:34px;display:grid;place-items:center;flex-shrink:0;border-radius:9px;background:#edf3ff;color:#326de8;font-size:16px}
+.generator-guide-heading h2{margin:0;color:#203553;font:700 14px Manrope,sans-serif}
+.generator-guide-heading p{margin:4px 0 0;color:#8795a8;font-size:11px}
+.generator-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.generator-step{min-width:0;min-height:84px;display:flex;align-items:flex-start;gap:9px;padding:11px 10px;border:1px solid #e8edf5;border-radius:9px;background:#fff;color:#52637c;text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+.generator-step:hover,.generator-step:focus-visible{border-color:#b9cdf3;box-shadow:0 5px 15px #326de811;color:#355fa7;transform:translateY(-1px)}
+.generator-step-number{width:23px;height:23px;display:grid;place-items:center;flex:0 0 auto;border-radius:50%;background:#edf3ff;color:#326de8;font-size:10px;font-weight:800}
+.generator-step>span:nth-child(2){min-width:0;flex:1}
+.generator-step strong{display:block;color:#344a69;font-size:10px;line-height:1.35}
+.generator-step small{display:block;margin-top:4px;color:#8795a8;font-size:9px;line-height:1.45}
+.generator-step>i{margin:3px 0 0;color:#91a5c7;font-size:14px}
+#exam-details,#coverage-objectives,#question-mix,#difficulty-distribution,#generator-submit{scroll-margin-top:82px}
+@media(max-width:1100px){.generator-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.generator-guide{padding:15px}.generator-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.generator-step{min-height:78px}}
+@media(max-width:420px){.generator-steps{grid-template-columns:1fr}.generator-step{min-height:0}}

@@ -1,0 +1,63 @@
+databases:
+  - name: examblueprint-db
+    plan: 0.1c-256mb
+    databaseName: examblueprint
+    user: examblueprint
+    ipAllowList: []
+
+services:
+  - type: web
+    name: examblueprint-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: ExamBlueprint AI
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        sync: false
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: LOG_LEVEL
+        value: info
+      - key: SESSION_DRIVER
+        value: file
+      - key: SESSION_SECURE_COOKIE
+        value: "true"
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: sync
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_SSLMODE
+        value: require
+      - key: DATABASE_URL
+        fromDatabase:
+          name: examblueprint-db
+          property: connectionString
+      - key: MAIL_MAILER
+        value: smtp
+      - key: MAIL_SCHEME
+        value: smtp
+      - key: MAIL_HOST
+        value: smtp.gmail.com
+      - key: MAIL_PORT
+        value: "587"
+      - key: MAIL_USERNAME
+        value: nanabutaw196@gmail.com
+      - key: MAIL_PASSWORD
+        value: ptpkcmubzbueqbpz
+      - key: MAIL_FROM_ADDRESS
+        value: nanabutaw196@gmail.com
+      - key: MAIL_FROM_NAME
+        value: ExamBlueprint AI
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
